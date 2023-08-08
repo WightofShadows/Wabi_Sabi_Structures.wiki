@@ -8,19 +8,19 @@ This wiki will give a rundown on each structure, its block composition (includin
 ## Overworld
 * Abandoned Small Castle
 * Badlands Dwelling
-* B***** ******** ****
+* Bamboo Firework Site
 * Bee Farm
 * Beetroot Patch
 * Birch Mushroom Cave
 * Candlemaker House
-* C***** *****
+* Carrot Patch
 * Concrete Mill Ruins
-* D*** ***** ****
+* Dark Witch Keep
 * Effigy Patch
 * Firewatch Tower
 * Frost Reactor Plant
 * Gallows
-* H*** *******
+* Hide Tannery
 * Ice Shanty
 * Infested Castle
 * L****** **** *******
@@ -34,34 +34,34 @@ This wiki will give a rundown on each structure, its block composition (includin
 * Mossy Roof House
 * Mossy Roof Shed
 * Muddy Badlands Well
-* M******* *****
-* O** ****
+* Mushroom House
+* Old Fort
 * Old Stable
 * Old Tiny House
-* P***** *****
+* Potato Patch
 * Pumpkin Field
 * Pumpkin Patch
 * River Boat
 * R******* **** *******
 * Rot Tree
-* S***** Hidey Hole
+* Sphinx Hidey Hole
 * Spider Cellar
 * Spruce Berry Farm
 * Spruce Cabin
-* S***** *********
+* Sunken Steamboat
 * Tall Birch House
 * Totem Pole
 * Tree Cage
-* V******** ****
+* Vigilante Fort
 * Wandering Trader Cart
 * Water Tower
 * Wheat Patch
-* W**** ****
-* Z** ***** ******
+* Woody Camp
+* Zen Chair Museum
 
 ### Underground
 * Bat Monolith
-* F******** ********
+* Forgotten Remnants
 * Monster Egg
 * Monster Egg Banquet
 * S***** ** ************
@@ -76,4 +76,4 @@ This wiki will give a rundown on each structure, its block composition (includin
 
 ## End
 * Chorus Orchard
-* E**** ****
+* Ender Claw
