@@ -6,7 +6,7 @@ This wiki will give a rundown on each structure, its block composition (includin
 
 # Structures
 ## Overworld
-* Abandoned Small Castle
+* [Abandoned Small Castle](https://github.com/WightofShadows/Wabi_Sabi_Structures/wiki/Abandoned-Small-Castle)
 * Badlands Dwelling
 * Bamboo Firework Site
 * Bee Farm
