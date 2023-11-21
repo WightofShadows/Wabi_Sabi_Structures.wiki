@@ -1,9 +1,9 @@
-# Structures
 ## Overworld
-<details>
-<summary> Click to expand </summary>
+<details open>
+<summary> Structures </summary>
+<p>
 
-* [Abandoned Small Castle](https://github.com/WightofShadows/Wabi_Sabi_Structures/wiki/Abandoned-Small-Castle)
+* [[Abandoned Small Castle]]
 * Badlands Dwelling
 * Bamboo Firework Site
 * Bee Farm
@@ -55,22 +55,26 @@
 * Wheat Patch
 * Woody Camp
 * Zen Chair Museum
+</p>
 </details>
 
 ### Underground
-<details>
-<summary> Click to expand </summary>
+<details open>
+<summary> Structures </summary>
+<p>
 
 * Bat Monolith
 * Forgotten Remnants
 * Monster Egg
 * Monster Egg Banquet
 * S***** ** ************
+</p>
 </details>
 
 ## Nether
-<details>
-<summary> Click to expand </summary>
+<details open>
+<summary> Structures </summary>
+<p>
 
 * Basalt Castle
 * Basalt Factory Ruin
@@ -78,12 +82,15 @@
 * Obsidian Egg
 * Strider Stable
 * Warped Ender Claw
+</p>
 </details>
 
 ## End
-<details>
-<summary> Click to expand </summary>
+<details open>
+<summary> Structures </summary>
+<p>
 
 * Chorus Orchard
 * Ender Claw
+</p>
 </details>
