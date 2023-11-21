@@ -1,6 +1,6 @@
-The Abandoned Small Castle is a medieval castle-like structure that contains precious treasure, but is also rigged with deadly traps throughout.
+The Abandoned Small Castle is a medieval castle that contains precious treasure, but is also rigged with deadly traps throughout.
 
-It generates in Plains and Sunflower Plains biomes. It also generates in the following modded biomes:
+It can be found uncommonly in Plains and Sunflower Plains biomes. It can also be found in the following modded biomes:
 * From Terralith: Arid Highlands, Moonlight Valley, Steppe, Shrubland
 * From Traverse: Flatlands
 
