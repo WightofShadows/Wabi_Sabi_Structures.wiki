@@ -1,3 +1,5 @@
+## [[Home]]
+
 ## Overworld
 <details open>
 <summary> Structures </summary>
