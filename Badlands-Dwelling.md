@@ -15,7 +15,15 @@ The Badlands Dwelling consists of the following blocks:
 ## Mobs
 
 ## Loot
-Each badlands dwelling bedroom chest contains 1-2 item stacks, with the following distribution:
+Each generic drinking water barrel contains 1-3 item stacks, with the following distribution:
+| Item  | Stack Size | Weight | Chance |
+| ----- | :--------: | :----: | :----: |
+| **Glass Bottle** | 2-5 | 20/39 | 72.0% |
+| **Water Bottle** | 1-3 | 14/39 | 56.2% |
+| **Bucket** | 1 | 4/39 | 19.1% |
+| **Water Bucket** | 1 | 1/39 | 5.0% |
+
+Each badlands dwelling bedroom chest or barrel contains 1-2 item stacks, with the following distribution:
 | Item  | Stack Size | Weight | Chance |
 | ----- | :--------: | :----: | :----: |
 | **Leather** | 3-12 | 10/38 | 36.0% |
@@ -28,7 +36,7 @@ Each badlands dwelling bedroom chest contains 1-2 item stacks, with the followin
 | **Leather Boots** (10-100% durability) | 1 | 1/38 | 3.9% |
 | **Emerald** | 1 | 1/38 | 3.9% |
 
-Each badlands dwelling kitchen chest contains items drawn from 2 pools, with the following distribution:
+Each badlands dwelling kitchen chest or barrel contains items drawn from 2 pools, with the following distribution:
 | Item  | Stack Size | Pool | Weight | Chance |
 | ----- | :--------: | :----: | :----: | :----: |
 | **Wheat** | 2-5 | 1 (1-3) | 15/81 | 32.7% |
@@ -48,7 +56,7 @@ Each badlands dwelling kitchen chest contains items drawn from 2 pools, with the
 | **Milk Bucket** | 1 | 2 (0-1) | 2/15 | 6.7% |
 | **Iron Sword** (10-30% durability) | 1 | 2 (0-1) | 1/15 | 3.3% |
 
-Each badlands dwelling storage chest contains items drawn from 2 pools, with the following distribution:
+Each badlands dwelling storage barrel contains items drawn from 2 pools, with the following distribution:
 | Item  | Stack Size | Pool | Weight | Chance |
 | ----- | :--------: | :----: | :----: | :----: |
 | **Stick** | 5-15 | 1 (1-4) | 20/106 | 39.1% |
