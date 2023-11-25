@@ -6,7 +6,7 @@
 <p>
 
 * [[Abandoned Small Castle]]
-* Badlands Dwelling
+* [[Badlands Dwelling]]
 * Bamboo Firework Site
 * Bee Farm
 * Beetroot Patch
