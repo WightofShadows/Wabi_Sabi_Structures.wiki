@@ -12,7 +12,7 @@ The Abandoned Small Castle consists of the following blocks:
 | ----- | :----: |
 
 ## Loot
-Each abandoned small castle loot chest contains items drawn from 2 pools, with the following distribution:
+Each abandoned small castle loot barrel contains items drawn from 2 pools, with the following distribution:
 | Item  | Stack Size | Pool | Weight | Chance |
 | ----- | :--------: | :----: | :----: | :----: |
 | **Cobweb** | 0-3 | 1 (0-1) | 1/1 | 37.5% |
@@ -23,7 +23,7 @@ Each abandoned small castle loot chest contains items drawn from 2 pools, with t
 | **Gold Ingot** | 1-5 | 2 (1-3) | 7/57 | 22.6% |
 | **Amethyst Shard** | 1-6 | 2 (1-3) | 5/57 | 16.5% |
 
-Each abandoned small castle soldier chest contains items drawn from 3 pools, with the following distribution:
+Each abandoned small castle soldier chest or barrel contains items drawn from 3 pools, with the following distribution:
 | Item  | Stack Size | Pool | Weight | Chance |
 | ----- | :--------: | :----: | :----: | :----: |
 | **Cobweb** | 1-5 | 1 (0-1) | 1/1 | 50% |
@@ -51,7 +51,7 @@ Each abandoned small castle soldier chest contains items drawn from 3 pools, wit
 | **Spyglass** | 1 | 3 (0-1) | 5/199 | 1.3% |
 | **Enchanted Iron Sword** (10-50% durability)<br>_Enchanted randomly from levels 0-10_ | 1 | 3 (0-1) | 1/199 | 0.3% |
 
-Each abandoned small castle storage chest contains items drawn from 3 pools, with the following distribution:
+Each abandoned small castle storage barrel contains items drawn from 3 pools, with the following distribution:
 | Item  | Stack Size | Pool | Weight | Chance |
 | ----- | :--------: | :----: | :----: | :----: |
 | **Cobweb** | 1-5 | 1 (0-1) | 1/1 | 50% |
@@ -73,3 +73,15 @@ Each abandoned small castle storage chest contains items drawn from 3 pools, wit
 | **Cake** | 1-2 | 3 (0-1) | 2/49 | 2.0% |
 | **Cooked Rabbit** | 2-4 | 3 (0-1) | 2/49 | 2.0% |
 | **Rabbit Stew** | 1-2 | 3 (0-1) | 1/49 | 1.0% |
+
+Each generic dispenser contains 1-2 item stacks, with the following distribution:
+| Item  | Stack Size | Weight | Chance |
+| ----- | :--------: | :----: | :----: |
+| **Arrow** | 2-5 | 9/10 | 94.5% |
+| **Arrow of Harming** | 1-4 | 1/10 | 14.5% |
+
+Each generic flame dispenser contains 1-2 item stacks, with the following distribution:
+| Item  | Stack Size | Weight | Chance |
+| ----- | :--------: | :----: | :----: |
+| **Fire Charge** | 1-3 | 69/70 | 99.3% |
+| **Lava Bucket** | 1 | 1/70 | 2.1% |
