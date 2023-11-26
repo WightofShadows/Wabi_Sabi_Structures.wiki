@@ -8,7 +8,7 @@ This wiki will give a rundown on each structure, its block composition (includin
 ## Overworld
 * [[Abandoned Small Castle]]
 * [[Badlands Dwelling]]
-* Bamboo Firework Site
+* [[Bamboo Firework Site]]
 * Bee Farm
 * Beetroot Patch
 * Birch Mushroom Cave
