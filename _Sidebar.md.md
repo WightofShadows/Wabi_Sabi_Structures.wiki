@@ -7,7 +7,7 @@
 
 * [[Abandoned Small Castle]]
 * [[Badlands Dwelling]]
-* Bamboo Firework Site
+* [[Bamboo Firework Site]]
 * Bee Farm
 * Beetroot Patch
 * Birch Mushroom Cave
