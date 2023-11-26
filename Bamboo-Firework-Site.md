@@ -39,3 +39,25 @@ Each bamboo firework site paper chest contains items drawn from 3 pools, with th
 | **Enchanted Book**<br>_Enchanted with Multishot_ | 1 | 3 (1) | 1/12 | 8.3% |
 | **Enchanted Book**<br>_Enchanted with Unbreaking I-III_ | 1 | 3 (1) | 1/12 | 8.3% |
 | **Enchanted Book**<br>_Enchanted with Quick Charge I-III_ | 1 | 3 (1) | 1/12 | 8.3% |
+
+Each generic firework dispenser contains 1-3 item stacks, with the following distribution:
+| Item  | Stack Size | Weight | Chance |
+| ----- | :--------: | :----: | :----: |
+| **Firework Rocket** (Flight Duration: 1, Small Ball, Red) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 2, Small Ball, Red) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 3, Small Ball, Red) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 1, Small Ball, Blue) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 2, Small Ball, Blue) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 3, Small Ball, Blue) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 1, Small Ball, Green) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 2, Small Ball, Green) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 3, Small Ball, Green) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 1, Small Ball, Yellow) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 2, Small Ball, Yellow) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 3, Small Ball, Yellow) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 1, Small Ball, Cyan) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 2, Small Ball, Cyan) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 3, Small Ball, Cyan) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 1, Small Ball, Magenta) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 2, Small Ball, Magenta) | 1 | 1/18 | 10.7% |
+| **Firework Rocket** (Flight Duration: 3, Small Ball, Magenta) | 1 | 1/18 | 10.7% |
