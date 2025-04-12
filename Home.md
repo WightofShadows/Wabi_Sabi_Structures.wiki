@@ -21,14 +21,16 @@ This wiki will give a rundown on each structure, its block composition (includin
 * Frost Reactor Plant
 * Gallows
 * Hide Tannery
+* Howlers Garrison
 * Ice Shanty
 * Infested Castle
-* L****** **** *******
 * Lighthouse
 * Llama Sanctuary
 * Lost Foot
 * Lumpy Tower
 * Marine Observation Hub
+* Melon Field
+* Melon Patch
 * Memorial of Tonkis
 * Moss Blob
 * Mossy Roof House
@@ -42,8 +44,8 @@ This wiki will give a rundown on each structure, its block composition (includin
 * Pumpkin Field
 * Pumpkin Patch
 * River Boat
-* R******* **** *******
 * Rot Tree
+* Sand Ship
 * Sphinx Hidey Hole
 * Spider Cellar
 * Spruce Berry Farm
@@ -52,11 +54,13 @@ This wiki will give a rundown on each structure, its block composition (includin
 * Tall Birch House
 * Totem Pole
 * Tree Cage
+* Turtle Soup Kitchen
 * Vigilante Fort
 * Wandering Trader Cart
 * Water Tower
 * Wheat Patch
 * Woody Camp
+* Xocolatl Farm
 * Zen Chair Museum
 
 ### Underground
@@ -64,7 +68,7 @@ This wiki will give a rundown on each structure, its block composition (includin
 * Forgotten Remnants
 * Monster Egg
 * Monster Egg Banquet
-* S***** ** ************
+* Shrine of Preservation
 
 ## Nether
 * Basalt Castle
