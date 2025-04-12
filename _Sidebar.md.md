@@ -20,14 +20,16 @@
 * Frost Reactor Plant
 * Gallows
 * Hide Tannery
+* Howlers Garrison
 * Ice Shanty
 * Infested Castle
-* L****** **** *******
 * Lighthouse
 * Llama Sanctuary
 * Lost Foot
 * Lumpy Tower
 * Marine Observation Hub
+* Melon Field
+* Melon Patch
 * Memorial of Tonkis
 * Moss Blob
 * Mossy Roof House
@@ -41,8 +43,8 @@
 * Pumpkin Field
 * Pumpkin Patch
 * River Boat
-* R******* **** *******
 * Rot Tree
+* Sand Ship
 * Sphinx Hidey Hole
 * Spider Cellar
 * Spruce Berry Farm
@@ -51,11 +53,13 @@
 * Tall Birch House
 * Totem Pole
 * Tree Cage
+* Turtle Soup Kitchen
 * Vigilante Fort
 * Wandering Trader Cart
 * Water Tower
 * Wheat Patch
 * Woody Camp
+* Xocolatl Farm
 * Zen Chair Museum
 </p>
 </details>
@@ -69,7 +73,7 @@
 * Forgotten Remnants
 * Monster Egg
 * Monster Egg Banquet
-* S***** ** ************
+* Shrine of Preservation
 </p>
 </details>
 
